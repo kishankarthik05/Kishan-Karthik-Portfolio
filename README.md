@@ -1,11 +1,36 @@
-<div align="center">
+# Kishan Karthik — Personal Portfolio
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Personal portfolio website for **Kishan Karthik**, Computer Science & Engineering undergraduate at **Adi Shankara Institute of Engineering and Technology**, showcasing projects across web development, ESP32 IoT systems, and Python/DSA.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Responsive Single-Page Layout**: Hero, About Me, Interactive Skills Matrix, Experience Timeline, Projects with interactive explorers (AquaPulse & FloraNet), Education & Certifications, and Contact form.
+- **Dark & Light Theme**: Dark mode by default with persistent Light/Dark switching.
+- **Interactive Visuals**: Pointer-reactive dot-grid canvas, scroll-triggered reveal animations, and interactive technical previews for AquaPulse and FloraNet.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tech Stack
 
-</div>
+- **Framework**: React 19 + TypeScript + Vite
+- **Styling**: Tailwind CSS v4
+- **Icons**: Lucide React
+
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Production Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## Deploying to GitHub Pages
+
+1. Push this repository to GitHub (`main` branch).
+2. Open **Settings → Pages** in your GitHub repository.
+3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+4. The included `.github/workflows/deploy.yml` workflow will automatically build and publish your site on every push to `main`.
